@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "cwd": "${workspaceFolder}",
+        "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] },
+        "env": { "NOPAUSE": "1" }
+    },
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "build.bat",
+            "problemMatcher": [],
+            "group": "build"
+        },
+        {
+            "label": "Flash",
+            "type": "shell",
+            "command": "flash.bat",
+            "problemMatcher": []
+        },
+        {
+            "label": "Build and Flash",
+            "dependsOrder": "sequence",
+            "dependsOn": ["Build", "Flash"],
+            "problemMatcher": [],
+            "group": { "kind": "build", "isDefault": true }
+        },
+        {
+            "label": "Simulate",
+            "type": "shell",
+            "command": "sim\\sim.bat",
+            "problemMatcher": []
+        }
+    ]
+}

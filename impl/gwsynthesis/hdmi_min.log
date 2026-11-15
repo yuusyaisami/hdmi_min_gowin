@@ -1,0 +1,36 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\ser10.v'
+Analyzing Verilog file 'C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\timing_720p.v'
+Analyzing Verilog file 'C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\tmds_encoder.v'
+Analyzing Verilog file 'C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\tmds_pll.v'
+Analyzing Verilog file 'C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\top.v'
+Analyzing Verilog file 'C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\video_core.v'
+Compiling module 'top'("C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\top.v":22)
+Compiling module 'tmds_pll'("C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\tmds_pll.v":3)
+Compiling module 'video_core'("C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\video_core.v":9)
+Compiling module 'timing_720p'("C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\timing_720p.v":8)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\timing_720p.v":35)
+WARN  (EX3791) : Expression size 12 truncated to fit in target size 11("C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\timing_720p.v":37)
+Compiling module 'tmds_encoder'("C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\tmds_encoder.v":13)
+Compiling module 'ser10'("C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\src\ser10.v":6)
+NOTE  (EX0101) : Current top module is "top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\impl\gwsynthesis\hdmi_min.vg" completed
+[100%] Generate report file "C:\Users\macar\OneDrive\Documents\Programl\FPGA\hdmi_min_gowin\impl\gwsynthesis\hdmi_min_syn.rpt.html" completed
+GowinSynthesis finish

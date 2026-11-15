@@ -1,0 +1,94 @@
+[
+ {
+  "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/top.v",
+  "InstLine" : 22,
+  "InstName" : "top",
+  "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/top.v",
+  "ModuleLine" : 22,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/top.v",
+    "InstLine" : 35,
+    "InstName" : "u_pll",
+    "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/tmds_pll.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "tmds_pll"
+   },
+   {
+    "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/top.v",
+    "InstLine" : 52,
+    "InstName" : "u_core",
+    "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/video_core.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "video_core",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/video_core.v",
+      "InstLine" : 23,
+      "InstName" : "u_timing",
+      "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/timing_720p.v",
+      "ModuleLine" : 8,
+      "ModuleName" : "timing_720p"
+     },
+     {
+      "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/video_core.v",
+      "InstLine" : 184,
+      "InstName" : "u_enc_b",
+      "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/tmds_encoder.v",
+      "ModuleLine" : 13,
+      "ModuleName" : "tmds_encoder"
+     },
+     {
+      "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/video_core.v",
+      "InstLine" : 185,
+      "InstName" : "u_enc_g",
+      "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/tmds_encoder.v",
+      "ModuleLine" : 13,
+      "ModuleName" : "tmds_encoder"
+     },
+     {
+      "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/video_core.v",
+      "InstLine" : 186,
+      "InstName" : "u_enc_r",
+      "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/tmds_encoder.v",
+      "ModuleLine" : 13,
+      "ModuleName" : "tmds_encoder"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/top.v",
+    "InstLine" : 59,
+    "InstName" : "u_ser_b",
+    "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/ser10.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "ser10"
+   },
+   {
+    "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/top.v",
+    "InstLine" : 60,
+    "InstName" : "u_ser_g",
+    "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/ser10.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "ser10"
+   },
+   {
+    "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/top.v",
+    "InstLine" : 61,
+    "InstName" : "u_ser_r",
+    "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/ser10.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "ser10"
+   },
+   {
+    "InstFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/top.v",
+    "InstLine" : 62,
+    "InstName" : "u_ser_clk",
+    "ModuleFile" : "C:/Users/macar/OneDrive/Documents/Programl/FPGA/hdmi_min_gowin/src/ser10.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "ser10"
+   }
+  ]
+ }
+]

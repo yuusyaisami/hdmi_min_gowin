@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Build + Flash (F5)",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "echo Done. Check the build/flash output above.",
+            "preLaunchTask": "Build and Flash"
+        }
+    ]
+}
