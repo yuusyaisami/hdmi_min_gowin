@@ -29,3 +29,17 @@
 - `yosys failed` → `build\yosys.log` の末尾
 - `nextpnr failed` → `build\nextpnr.log` の末尾
 - 書き込めない → Zadig で WinUSB が入っているか（Gowin Programmer 不要）
+
+## コード量（LOC）
+
+2026-11-30時点の既定ブランチにあるGit管理下のソースファイルを `cloc 1.98` で集計しました。空行・コメント行、Markdown、設定・データ、ビルド出力は除外しています。生成C#はC#に合算しています。
+
+| 言語 | コード行数 |
+| --- | ---: |
+| HTML | 20,659 |
+| F# | 2,716 |
+| Verilog-SystemVerilog | 480 |
+| DOS Batch | 67 |
+| Stata | 18 |
+
+※LOCはコード行数であり、論理的な処理ステップ数とは異なります。
